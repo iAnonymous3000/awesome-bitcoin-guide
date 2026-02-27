@@ -540,3 +540,4 @@ Bitcoin represents a significant shift in how we think about money and financial
 ---
 
 **Disclaimer:** This guide is for informational purposes only and does not constitute financial, legal, or tax advice. Always conduct your own research and consult with professionals where appropriate.
+- [BitcoinCompanies](https://bitcoincompanies.co/) - Corporate Bitcoin treasury map and leaderboard (claimed vs verified).
